@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Jerrick Austin Manuel G — AI engineer: quantum ML, vision AI, health tech">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="78%">
+      <stop offset="0" stop-color="#2b0606"/>
+      <stop offset=".55" stop-color="#110303"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#dc2626" stroke-opacity=".07"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" opacity=".38"/>
+    </pattern>
+    <linearGradient id="pulse" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff4444" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#ff4444"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#dc2626" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#dc2626" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#dc2626" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <style>
+    .name { font: 800 60px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 7px; }
+    .main { fill: #f5f5f5; }
+    .ghostR { fill: #ff2020; animation: gr 4s infinite steps(1); }
+    .ghostC { fill: #22d3ee; animation: gc 4s infinite steps(1); }
+    @keyframes gr { 0%, 84%, 100% { transform: translate(0, 0); opacity: 0; } 86% { transform: translate(-6px, 1px); opacity: .85; } 89% { transform: translate(5px, -2px); opacity: .7; } 92% { transform: translate(-3px, 0); opacity: .55; } }
+    @keyframes gc { 0%, 84%, 100% { transform: translate(0, 0); opacity: 0; } 86% { transform: translate(6px, -1px); opacity: .45; } 89% { transform: translate(-4px, 2px); opacity: .35; } 92% { transform: translate(2px, 0); opacity: .3; } }
+    .sub { font: 600 17px Consolas, 'Courier New', monospace; fill: #fca5a5; letter-spacing: 5px; }
+    .hud { font: 600 12.5px Consolas, 'Courier New', monospace; fill: #ef4444; letter-spacing: 2.5px; }
+    .hudDim { fill: #9f6b6b; }
+    .blink { animation: blink 1.1s steps(2) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .ecg { stroke-dasharray: 220 1800; animation: run 3.4s linear infinite; }
+    @keyframes run { from { stroke-dashoffset: 2020; } to { stroke-dashoffset: 0; } }
+    .p { animation: float 7s ease-in-out infinite; }
+    .p2 { animation-delay: -2s; } .p3 { animation-delay: -4s; } .p4 { animation-delay: -5.5s; }
+    @keyframes float { 0%, 100% { transform: translateY(0); opacity: .15; } 50% { transform: translateY(-16px); opacity: .7; } }
+    .sweep { animation: sweep 6s linear infinite; }
+    @keyframes sweep { from { transform: translateX(-300px); } to { transform: translateX(1580px); } }
+    .bpm { animation: bpm 0.85s ease-in-out infinite; transform-origin: 1171px 299px; }
+    @keyframes bpm { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.35); } }
+  </style>
+
+  <!-- cabinet -->
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)"/>
+  <ellipse cx="640" cy="150" rx="420" ry="90" fill="#dc2626" opacity=".10" filter="url(#soft)"/>
+  <rect class="sweep" x="0" y="0" width="160" height="340" fill="#ff4444" opacity=".035"/>
+
+  <!-- drifting particles -->
+  <g fill="#ff4444">
+    <circle class="p" cx="140" cy="210" r="2"/>
+    <circle class="p p2" cx="330" cy="90" r="1.6"/>
+    <circle class="p p3" cx="980" cy="70" r="2.2"/>
+    <circle class="p p4" cx="1120" cy="200" r="1.8"/>
+    <circle class="p p2" cx="760" cy="230" r="1.4"/>
+    <circle class="p p3" cx="520" cy="60" r="1.5"/>
+  </g>
+
+  <!-- HUD frame -->
+  <g fill="none" stroke="#dc2626" stroke-width="2" opacity=".75">
+    <path d="M24 52V24H52"/><path d="M1228 24H1256V52"/>
+    <path d="M24 288V316H52"/><path d="M1256 288V316H1228"/>
+  </g>
+  <text x="44" y="46" class="hud"><tspan class="blink">●</tspan> SYSTEM ONLINE</text>
+  <text x="1236" y="46" class="hud hudDim" text-anchor="end">SMVEC // INDIA</text>
+
+  <!-- name with glitch ghosts -->
+  <g class="name" text-anchor="middle">
+    <text x="640" y="150" class="ghostR">JERRICK AUSTIN MANUEL G</text>
+    <text x="640" y="150" class="ghostC">JERRICK AUSTIN MANUEL G</text>
+    <text x="640" y="150" class="main" filter="url(#glow)">JERRICK AUSTIN MANUEL G</text>
+  </g>
+  <rect x="340" y="172" width="600" height="2" fill="url(#edge)"/>
+  <text x="640" y="208" class="sub" text-anchor="middle">AI ENGINEER · QUANTUM ML · VISION AI · HEALTH TECH</text>
+
+  <!-- vitals: an ECG line with a travelling pulse -->
+  <path d="M0 270H250l12-6 10 6h18l8-40 10 74 9-42 7 8h30l14-12 14 12H690l12-6 10 6h18l8-40 10 74 9-42 7 8h30l14-12 14 12H1280"
+        fill="none" stroke="#7f1d1d" stroke-width="1.6" opacity=".55"/>
+  <path class="ecg" d="M0 270H250l12-6 10 6h18l8-40 10 74 9-42 7 8h30l14-12 14 12H690l12-6 10 6h18l8-40 10 74 9-42 7 8h30l14-12 14 12H1280"
+        fill="none" stroke="url(#pulse)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <text x="44" y="303" class="hud hudDim">BUILDING INTELLIGENT SYSTEMS THAT SEE, THINK &amp; HEAL</text>
+  <g>
+    <path class="bpm" d="M1171 306c-9-7-15-12-15-18a7 7 0 0 1 15-3 7 7 0 0 1 15 3c0 6-6 11-15 18z" fill="#ef4444"/>
+    <text x="1150" y="303" class="hud" text-anchor="end">VITALS: STABLE</text>
+  </g>
+
+  <rect width="1280" height="340" fill="url(#scan)"/>
+</svg>
