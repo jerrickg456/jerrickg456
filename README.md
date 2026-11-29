@@ -4,10 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=DC2626&center=true&vCenter=true&repeat=true&width=760&height=44&lines=%E2%9A%A1+Turning+ideas+into+intelligent+systems;%F0%9F%94%AE+Quantum+ML+%C2%B7+Vision+AI+%C2%B7+Smart+agents;%F0%9F%8F%A5+Building+AI+that+protects+%26+heals;%F0%9F%9B%B0%EF%B8%8F+Just+shipped%3A+KLWS+40.4+FM+%E2%80%94+a+404+that+broadcasts" alt="Typing SVG"/></a>
 
-[![Followers](https://img.shields.io/github/followers/jerrickg456?logo=github&style=for-the-badge&color=dc2626&labelColor=0a0a0a)](https://github.com/jerrickg456?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=jerrickg456&style=for-the-badge&color=7f1d1d&label=VISITORS)
 [![Gmail](https://img.shields.io/badge/Gmail-jerrickaustinm-dc2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a)](mailto:jerrickaustinm@gmail.com)
-[![Now live](https://img.shields.io/badge/Now_live-KLWS_40.4_FM-ff4444?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a)](https://klws-404.vercel.app/this-does-not-exist)
 
 </div>
 
@@ -30,7 +27,7 @@
 </td>
 <td width="44%" align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="330" alt="coding"/>
+<img src="assets/terminal.svg" width="380" alt="Terminal: whoami — Jerrick, AI engineer at SMVEC"/>
 
 </td>
 </tr>
