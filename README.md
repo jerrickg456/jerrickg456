@@ -27,7 +27,7 @@
 </td>
 <td width="44%" align="center">
 
-<img src="assets/terminal.svg" width="380" alt="Terminal: whoami — Jerrick, AI engineer at SMVEC"/>
+<img src="assets/whoami.svg" width="380" alt="Terminal: whoami — Jerrick, AI engineer at SMVEC"/>
 
 </td>
 </tr>
